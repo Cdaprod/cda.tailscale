@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 To create a `README.md` for a `cda.tailscale` repository and an ACL file structure based on GitOps practices with GitHub as detailed in [Tailscale's GitOps ACLs documentation](https://tailscale.com/kb/1306/gitops-acls-github), here's a suggested outline:
 
 ---
